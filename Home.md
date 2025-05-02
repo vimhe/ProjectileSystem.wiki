@@ -2,7 +2,7 @@ Welcome to the ProjectileSystem wiki!
 
 # How to  run example project .
 
- 1.  Buy plugins "Projectile System", and download it  , Add to My Library on Fab
+ 1.  Buy plugins "Table Projectile System", and download it  , Add to My Library on Fab
  2. Open Epic Game Launcher, Find Library, Refresh Fab Library, Find "ProjectileSystem" Install to Engine
  3. Open Unreal Project, Open Editor -> Plugins, Find "ProjectileSystem" and Enable it.
  4.  Open example map, and run
